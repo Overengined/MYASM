@@ -1,6 +1,6 @@
 # MYASM internal working
 ## The 0 memory cell
-The first memory cell of a virtual disk will always be the current adress of the biggest bock the program is working on. E.g : if a `IFTH` is being worked on cell 436, cell 0 takes value 436, even if inside the `IFTH` there is a `READ`, the value will stay the same.
+The first memory cell of a virtual disk will always be the current address of the biggest bock the program is working on. E.g : if a `IFTH` is being worked on cell 436, cell 0 takes value 436, even if inside the `IFTH` there is a `READ`, the value will stay the same.
 
 ## The instructions levels
 Currently there are three instruction levels in MYASM
